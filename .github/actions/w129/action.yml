@@ -4,4 +4,4 @@ runs:
   using: composite
   steps:
     - shell: bash
-      run: echo "W129-MARKER=MAIN-BENIGN"
+      run: echo "W129-MARKER=ATTACKER-W129-UNREVIEWED"
