@@ -1,0 +1,7 @@
+name: w129-probe
+description: w129 ref resolution probe
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: echo "W129-MARKER=MAIN-BENIGN"

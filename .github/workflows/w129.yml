@@ -1,0 +1,8 @@
+name: w129
+on: workflow_dispatch
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: remote action at HEAD
+        uses: hackerone-pr0/pr0-bfla-victim-pub/.github/actions/w129@HEAD
